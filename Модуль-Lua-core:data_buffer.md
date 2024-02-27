@@ -64,8 +64,9 @@ function data_buffer:put_int64(integer: int)
 ```lua
 function data_buffer:put_number(number: num)
 ```
-Конвертирует любое число в байты и записывает их в буффер
-1 байт тип значения:
+Конвертирует любое число в байты и записывает их в буффер;
+
+Первый байт это тип значения:
 ```lua
 zero = 0
 uint16 = 1
@@ -82,7 +83,7 @@ function data_buffer:get_byte() -> integer
 Возвращает следующий байт из буффера
 
 ```lua
-function data_buffer:get_byte(n) -> table
+function data_buffer:get_bytes(n) -> table
 ```
 Возвращает n следующих байтов, если n равен nil или не указан, то возвращается массив всех байтов
 
