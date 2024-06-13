@@ -1,1 +1,1 @@
-[Documentation](https://github.com/MihailRis/VoxelEngine-Cpp/tree/main/doc/en/0.Home.md) | [Документация](https://github.com/MihailRis/VoxelEngine-Cpp/tree/main/doc/ru/0.Главная.md)
+[Documentation](https://github.com/MihailRis/VoxelEngine-Cpp/tree/main/doc/en/main-page.md) | [Документация](https://github.com/MihailRis/VoxelEngine-Cpp/tree/main/doc/ru/main-page.md)
